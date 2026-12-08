@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Rahza Deenz — printable kids activity books, practical eBooks and planners, and editable templates for freelancers and small businesses. Instant download." />
+<link rel="icon" href="data:," />
+<title>Rahza Deenz — Kids Books, eBooks, Planners &amp; Templates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f6fb; --surface:#ffffff; --ink:#14213d; --muted:#55627c;
+    --navy:#0d1b36; --navy2:#13294f; --gold:#e3a81c; --gold-ink:#7a5600;
+    --teal:#0e7c7b; --line:#dde3ef; --chip:#e9eef8;
+    --shadow:0 10px 30px rgba(13,27,54,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a1120; --surface:#121e36; --ink:#eef2fa; --muted:#a7b3c9;
+      --navy:#0d1b36; --navy2:#162c52; --gold:#f0b93a; --gold-ink:#f0b93a;
+      --teal:#3ec6c3; --line:#243355; --chip:#1a2a4a;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.55; font-size:16.5px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.12;margin:0}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* Nav */
+  header.nav{
+    position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;
+    border-bottom:3px solid var(--gold);
+  }
+  .nav-in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  .brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none;margin-right:auto;padding:6px 0}
+  .brand span{color:var(--gold)}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{
+    text-decoration:none;font-weight:600;font-size:.95rem;color:#dbe4f5;
+    padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
+  }
+  .nav-links a:hover{background:rgba(255,255,255,.12);color:#fff}
+  .nav-links a.cta{background:var(--gold);color:#241a00}
+  .nav-links a.cta:hover{background:#f2bc3d;color:#241a00}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#fff;overflow:hidden}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:52px 20px 56px}
+  .hero h1{font-size:clamp(2.1rem,5.2vw,3.4rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{color:#c9d5ec;font-size:1.12rem;max-width:34rem;margin:18px 0 26px}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;
+    text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease;
+  }
+  .btn-gold{background:var(--gold);color:#241a00}
+  .btn-gold:hover{background:#f2bc3d}
+  .btn-ghost{border-color:#5b719c;color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .hero-note{color:#93a7c9;font-size:.92rem;margin-top:18px}
+  .hero-covers{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .hero-covers img{border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.4);aspect-ratio:1/1;object-fit:cover;width:100%;height:100%}
+  .hero-covers a{display:block;border-radius:14px}
+  .hero-covers a:first-child{grid-column:1/-1}
+  .hero-covers a:first-child img{aspect-ratio:16/9;object-position:top}
+  .hero-covers a:focus-visible,.btn:focus-visible,.nav-links a:focus-visible,.filter-btn:focus-visible,.buy:focus-visible,.row-link:focus-visible,.shop-card:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+  /* Category strip */
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:-30px auto 0;position:relative;z-index:2}
+  .cat{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:20px;box-shadow:var(--shadow);text-decoration:none;
+  }
+  .cat h3{font-size:1.12rem;margin-bottom:6px}
+  .cat p{margin:0;color:var(--muted);font-size:.95rem}
+  .cat .go{color:var(--teal);font-weight:700;font-size:.92rem;display:inline-block;margin-top:10px}
+
+  section{padding:56px 0 8px;scroll-margin-top:120px}
+  .sec-head{max-width:42rem;margin-bottom:24px}
+  .sec-head h2{font-size:clamp(1.7rem,3.6vw,2.3rem);font-weight:800}
+  .sec-head p{color:var(--muted);margin:10px 0 0}
+
+  /* Filters */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+  .filter-btn{
+    font:inherit;font-weight:600;font-size:.95rem;cursor:pointer;
+    min-height:44px;padding:10px 18px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
+  }
+  .filter-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){
+    .filter-btn[aria-pressed="true"]{background:var(--gold);color:#241a00;border-color:var(--gold)}
+  }
+
+  /* Product grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  }
+  .card[hidden]{display:none}
+  .card img{aspect-ratio:1/1;object-fit:cover;object-position:top;width:100%;background:var(--chip)}
+  .card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .tag{
+    align-self:flex-start;font-size:.78rem;font-weight:700;letter-spacing:.04em;
+    text-transform:uppercase;color:var(--gold-ink);background:var(--chip);
+    padding:4px 10px;border-radius:999px;
+  }
+  .card h3{font-size:1.18rem}
+  .card p{margin:0;color:var(--muted);font-size:.96rem;flex:1}
+  .card-foot{display:flex;align-items:center;gap:12px;margin-top:8px}
+  .price{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.3rem}
+  .buy{
+    margin-left:auto;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;
+    min-height:44px;padding:11px 18px;border-radius:999px;display:inline-flex;align-items:center;
+  }
+  .buy:hover{filter:brightness(1.1)}
+  .fine{font-size:.82rem;color:var(--muted)}
+
+  /* Catalogue list */
+  .rows{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+  .row{
+    display:flex;align-items:center;gap:14px;padding:14px 18px;
+    border-top:1px solid var(--line);flex-wrap:wrap;
+  }
+  .row:first-child{border-top:none}
+  .row .t{font-weight:600}
+  .row .d{color:var(--muted);font-size:.92rem;width:100%}
+  @media(min-width:720px){ .row .d{width:auto;flex:1} }
+  .row .p{font-weight:700;white-space:nowrap}
+  .row-link{
+    color:var(--teal);font-weight:700;text-decoration:none;white-space:nowrap;
+    min-height:40px;display:inline-flex;align-items:center;padding:8px 6px;
+  }
+  .row-link:hover{text-decoration:underline}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+  .about-grid p{color:var(--muted);margin:0 0 14px}
+  .about-grid p strong{color:var(--ink)}
+  .brands{display:grid;gap:12px}
+  .brand-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+  .brand-card h3{font-size:1.08rem;margin-bottom:4px}
+  .brand-card p{margin:0;color:var(--muted);font-size:.95rem}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .step{background:var(--chip);border-radius:16px;padding:18px}
+  .step .n{
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.5rem;color:var(--gold-ink);
+  }
+  .step h3{font-size:1.02rem;margin:4px 0 4px}
+  .step p{margin:0;color:var(--muted);font-size:.93rem}
+
+  /* Shops */
+  .shops{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .shop-card{
+    background:var(--navy);color:#fff;border-radius:16px;padding:20px;text-decoration:none;
+    display:block;min-height:44px;
+  }
+  .shop-card h3{font-size:1.15rem;color:var(--gold);margin-bottom:4px}
+  .shop-card p{margin:0;color:#c9d5ec;font-size:.92rem}
+  .shop-card:hover{background:var(--navy2)}
+
+  footer{margin-top:64px;background:var(--navy);color:#c9d5ec;padding:36px 0 44px}
+  footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+  footer .brand{color:#fff}
+  footer p{margin:0;font-size:.93rem}
+  footer a.mail{color:var(--gold);font-weight:700;text-decoration:none;padding:10px 0;display:inline-block}
+  footer a.mail:hover{text-decoration:underline}
+
+  @media(max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .shops{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(max-width:680px){
+    .hero-in{grid-template-columns:1fr;padding:38px 20px 48px;gap:26px}
+    .cats{grid-template-columns:1fr;margin-top:-24px}
+    .grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    section{padding:44px 0 4px}
+    .nav-in{gap:6px;padding-top:8px;padding-bottom:8px}
+    .brand{font-size:1.1rem}
+    .nav-links a{padding:8px 9px;font-size:.9rem;min-height:38px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Rahza <span>Deenz</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#catalogue">More products</a>
+      <a href="#about">About</a>
+      <a href="#shops">Our shops</a>
+      <a class="cta" href="https://azharma2.gumroad.com" target="_blank" rel="noopener">Buy on Gumroad</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Printable books, planners &amp; templates for <em>everyday life</em>.</h1>
+      <p class="lead">Rahza Deenz makes digital products you can download in minutes — activity books that keep kids learning and colouring, practical eBooks and planners for home and money, and editable templates for freelancers and small businesses.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#shop">Shop featured products</a>
+        <a class="btn btn-ghost" href="#about">About Rahza Deenz</a>
+      </div>
+      <p class="hero-note">Instant download after purchase · Print at home or use on any device · No shipping, no waiting</p>
+    </div>
+    <div class="hero-covers">
+      <a href="https://azharma2.gumroad.com/l/dlrrga" target="_blank" rel="noopener" aria-label="Ultimate Kids Activity Bundle on Gumroad">
+        <img src="assets/kids-bundle.jpg" alt="Ultimate Kids Activity Bundle cover — nine kids books including Cute Baby Animals, Dinosaur Adventure and Alphabet Learning Workbook">
+      </a>
+      <a href="https://azharma2.gumroad.com/l/mbikgx" target="_blank" rel="noopener" aria-label="The $100 Grocery Rescue Challenge on Gumroad">
+        <img src="assets/grocery-rescue.jpg" alt="The $100 Grocery Rescue Challenge eBook cover with jars of lentils and rice, eggs and vegetables">
+      </a>
+      <a href="https://azharma2.gumroad.com/l/bsszw" target="_blank" rel="noopener" aria-label="Real Estate Agents Instagram Post Pack on Gumroad">
+        <img src="assets/real-estate.jpg" alt="Real Estate Agents Instagram Post Pack cover — 10 editable Canva templates with colourful houses">
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="cats">
+    <a class="cat" href="#shop" data-jump-filter="kids">
+      <h3>Kids books</h3>
+      <p>Colouring, tracing, mazes and workbooks for ages 2–8, under Khalifa's Koloring Talents.</p>
+      <span class="go">Browse kids books →</span>
+    </a>
+    <a class="cat" href="#shop" data-jump-filter="life">
+      <h3>eBooks &amp; planners</h3>
+      <p>Money, food, habits and family fun — practical guides from Rahza Deenz Secrets.</p>
+      <span class="go">Browse eBooks →</span>
+    </a>
+    <a class="cat" href="#shop" data-jump-filter="tools">
+      <h3>Templates &amp; tools</h3>
+      <p>Canva packs, resume templates and trackers that save freelancers hours every week.</p>
+      <span class="go">Browse templates →</span>
+    </a>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Featured products</h2>
+      <p>Our most complete bundles and newest packs. Every product is a digital download — pay once, keep it forever, print as many copies as your family or business needs.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter products by category">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="kids" aria-pressed="false">Kids books</button>
+      <button type="button" class="filter-btn" data-filter="life" aria-pressed="false">eBooks &amp; planners</button>
+      <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Templates &amp; tools</button>
+    </div>
+
+    <div class="grid" id="product-grid">
+      <article class="card" data-cat="kids">
+        <img src="assets/kids-bundle.jpg" alt="Ultimate Kids Activity Bundle cover showing nine book covers" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Kids · Bundle</span>
+          <h3>Ultimate Kids Activity Bundle</h3>
+          <p>Nine books in one download — baby animals, dinosaurs, alphabet, numbers, mazes, farm animals, underwater, space and shapes. Ages 3–8.</p>
+          <div class="card-foot"><span class="price">$19.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/dlrrga" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="kids">
+        <img src="assets/preschool.jpg" alt="My First Preschool Activity Book cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Kids · Ages 2–5</span>
+          <h3>My First Preschool Activity Book</h3>
+          <p>A 39-page printable starter: pre-writing lines, shapes, numbers 1–10 tracing, ABCD tracing, colouring pages and matching games.</p>
+          <div class="card-foot"><span class="price">$4.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/riyxik" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life">
+        <img src="assets/grocery-rescue.jpg" alt="The $100 Grocery Rescue Challenge eBook cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">eBook · Money &amp; food</span>
+          <h3>The $100 Grocery Rescue Challenge</h3>
+          <p>A 60-page plan to cut your grocery bill, waste less and eat well — pantry-first meals, smart lists and a step-by-step challenge.</p>
+          <div class="card-foot"><span class="price">$14.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/mbikgx" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life">
+        <img src="assets/habit-tracker.jpg" alt="2027 Habit Tracker printable cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Planner · 2027</span>
+          <h3>2027 Habit Tracker</h3>
+          <p>Build good habits one day at a time with a simple printable tracker you can use all year.</p>
+          <div class="card-foot"><span class="price">$4.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/ukdkek" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life">
+        <img src="assets/mystery-dinner.jpg" alt="The 30-Minute Mystery Dinner printable kit cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Printable kit · Party</span>
+          <h3>The 30-Minute Mystery Dinner</h3>
+          <p>A choose-your-own-adventure dinner party kit — guests solve a light fictional mystery between courses. 22-page printable kit.</p>
+          <div class="card-foot"><span class="price">$9.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/rqwvg" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <img src="assets/freelancer-tracker.jpg" alt="Freelancer Income, Expenses and Tax Tracker cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Tool · Freelancers</span>
+          <h3>Freelancer Income, Expenses &amp; Tax Tracker</h3>
+          <p>Know what you earned, what you spent and what tax to set aside — spreadsheet tracker plus a Notion blueprint for clients and projects.</p>
+          <div class="card-foot"><span class="price">$12.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/dbkqpo" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <img src="assets/real-estate.jpg" alt="Real Estate Agents Instagram Post Pack cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Canva · Real estate</span>
+          <h3>Real Estate Agents Instagram Pack</h3>
+          <p>10 editable Canva posts — Just Listed, Open House, Sold, tips and market updates — ready to brand in minutes.</p>
+          <p class="fine">Uses premium Canva elements; Canva Pro needed to edit those without watermarks.</p>
+          <div class="card-foot"><span class="price">$19.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/bsszw" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <img src="assets/therapists.jpg" alt="Therapists and Coaches Instagram Pack cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Canva · Therapists</span>
+          <h3>Therapists &amp; Coaches Instagram Pack</h3>
+          <p>10 calm, professional Canva posts for therapists and coaches — made with free elements, so any Canva account can edit them.</p>
+          <div class="card-foot"><span class="price">$19.00</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/gopwk" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tools">
+        <img src="assets/resume.jpg" alt="Resume Templates pack cover" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Canva · Careers</span>
+          <h3>Resume Templates</h3>
+          <p>Three clean resume designs plus a matching cover letter, editable in Canva — modern, classic and minimal styles.</p>
+          <p class="fine">Uses premium Canva elements; Canva Pro needed to edit those without watermarks.</p>
+          <div class="card-foot"><span class="price">$14.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/oasove" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life">
+        <img src="assets/wedding-pack.jpg" alt="Wedding Invitation Templates Pack 2 cover with framed designs" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Printable · Wedding</span>
+          <h3>Wedding Invitation Templates — Pack 2</h3>
+          <p>Trending 2027 invitation styles as printable, fillable PDFs — add your names, date and venue, then print.</p>
+          <div class="card-foot"><span class="price">$9.99</span>
+            <a class="buy" href="https://azharma2.gumroad.com/l/ivggsx" target="_blank" rel="noopener">Buy now</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="catalogue">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>More products</h2>
+      <p>More from the catalogue, one tap from checkout. Prices in USD; your shop shows the price in your local currency at checkout.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="t">Cute Baby Animals Colouring Book</span><span class="d">40 fun pages for ages 3–6</span><span class="p">$5.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/uitsta" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Dinosaur Adventure Colouring Book</span><span class="d">Colouring pages for ages 3–8</span><span class="p">$5.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/cjmrqj" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Alphabet Learning Workbook</span><span class="d">Trace, colour, match and play — ages 3–6</span><span class="p">$6.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/pqgobh" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Numbers and Counting Workbook</span><span class="d">Count, trace, colour and play — ages 3–6</span><span class="p">$5.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/djxrpp" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Fun Mazes and Puzzles</span><span class="d">Mazes, word searches, sudoku and dot-to-dot — ages 5–8</span><span class="p">$5.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/sckhl" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Farm Animals Colouring Book</span><span class="d">Colouring pages for ages 3–6</span><span class="p">$4.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/lzcxr" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Underwater Adventure Colouring Book</span><span class="d">Sea creatures to colour — ages 4–8</span><span class="p">$4.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/omzqxc" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Space Explorer Activity Book</span><span class="d">Mazes, colouring, sudoku and quizzes — ages 5–8</span><span class="p">$5.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/iyiydi" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Shapes and Colours Workbook</span><span class="d">First shapes and colours — ages 3–5</span><span class="p">$4.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/siltsa" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">My First Christmas — Simple Colouring Book</span><span class="d">Gentle first colouring for ages 2–5</span><span class="p">$4.99</span><a class="row-link" href="https://payhip.com/b/q6D9H" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Enchanted Winter Christmas</span><span class="d">Christmas colouring book on Ko-fi</span><span class="p">$4.99</span><a class="row-link" href="https://ko-fi.com/s/7ca07c44ad" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Wedding Invitation Templates — Pack 1</span><span class="d">10 designs in 10 languages, printable fillable PDFs</span><span class="p">$14.99</span><a class="row-link" href="https://azharma2.gumroad.com/l/yizzch" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Freelancer Business Toolkit</span><span class="d">Invoice, expense and client tracker spreadsheets</span><span class="p">$12.99</span><a class="row-link" href="https://payhip.com/b/hjDe3" target="_blank" rel="noopener">Buy →</a></div>
+      <div class="row"><span class="t">Rahza Deenz Secrets — Membership</span><span class="d">Four tiers from Air to Fire: early access and member perks</span><span class="p">from $1.99/mo</span><a class="row-link" href="https://azharma2.gumroad.com/l/swwmb" target="_blank" rel="noopener">Join →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>About Rahza Deenz</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p><strong>Rahza Deenz is a small digital-products studio from India</strong>, making printable books, eBooks and templates for families, freelancers and small businesses around the world.</p>
+        <p>Everything here is made to be used, not just looked at: kids books with big, friendly pages for small hands; money and food guides written in plain, easy English; and templates that turn hours of design work into a few minutes of editing.</p>
+        <p>Products are sold through trusted shops — Gumroad, Payhip and Ko-fi — so checkout is secure and your download arrives instantly, wherever you live.</p>
+      </div>
+      <div class="brands">
+        <div class="brand-card">
+          <h3>Khalifa's Koloring Talents</h3>
+          <p>Colouring books, tracing workbooks and activity packs for children ages 2–8.</p>
+        </div>
+        <div class="brand-card">
+          <h3>Rahza Deenz Secrets</h3>
+          <p>Practical eBooks and planners on food, money, health and habits — plus the membership.</p>
+        </div>
+        <div class="brand-card">
+          <h3>Rahza Deenz</h3>
+          <p>Canva template packs, resume designs and business trackers for freelancers and professionals.</p>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Pick a product</h3><p>Tap Buy and check out securely on Gumroad, Payhip or Ko-fi.</p></div>
+      <div class="step"><span class="n">2</span><h3>Download instantly</h3><p>Your files arrive right after payment — no shipping, no waiting for delivery.</p></div>
+      <div class="step"><span class="n">3</span><h3>Print or edit</h3><p>Print at home as often as you need, or open templates in Canva and make them yours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="shops">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our shops</h2>
+      <p>Browse digital products on Gumroad, Payhip and Ko-fi, or shop print-on-demand designs on Redbubble.</p>
+    </div>
+    <div class="shops">
+      <a class="shop-card" href="https://azharma2.gumroad.com" target="_blank" rel="noopener"><h3>Gumroad</h3><p>Main shop — full catalogue, instant download</p></a>
+      <a class="shop-card" href="https://payhip.com/RahzaDeenz" target="_blank" rel="noopener"><h3>Payhip</h3><p>Digital products with easy checkout</p></a>
+      <a class="shop-card" href="https://ko-fi.com/rahzadeenz" target="_blank" rel="noopener"><h3>Ko-fi</h3><p>Shop and support the studio</p></a>
+      <a class="shop-card" href="https://www.redbubble.com/people/RahzaDeenz/shop" target="_blank" rel="noopener"><h3>Redbubble</h3><p>Print-on-demand designs on tees and more</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">Rahza <span>Deenz</span></a>
+    <p>Questions about a product or your download?<br>
+    <a class="mail" href="mailto:rahzaauh@gmail.com">rahzaauh@gmail.com</a></p>
+    <p style="margin-left:auto">Digital products · Instant download · Made in India</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#product-grid .card');
+  function setFilter(name){
+    buttons.forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === name ? 'true' : 'false');
+    });
+    cards.forEach(function(c){
+      c.hidden = !(name === 'all' || c.getAttribute('data-cat') === name);
+    });
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ setFilter(b.getAttribute('data-filter')); });
+  });
+  document.querySelectorAll('[data-jump-filter]').forEach(function(a){
+    a.addEventListener('click', function(){ setFilter(a.getAttribute('data-jump-filter')); });
+  });
+})();
+</script>
+</body>
+</html>
