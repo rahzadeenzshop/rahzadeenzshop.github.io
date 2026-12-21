@@ -182,6 +182,18 @@
   footer a.mail{color:var(--gold);font-weight:700;text-decoration:none;padding:10px 0;display:inline-block}
   footer a.mail:hover{text-decoration:underline}
 
+
+  /* What we sell (top) */
+  .sell-top{background:linear-gradient(180deg,#f7f2e9,#efe3cf);color:#252525;border-bottom:3px solid #b3945b}
+  @media (prefers-color-scheme: dark){.sell-top{background:linear-gradient(180deg,#1c2436,#141c2e);color:#eef2fa}}
+  .sell-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .sell-card{background:var(--surface);border:1px solid #d8c5aa;border-radius:16px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+  .sell-card h3{font-size:1.08rem}.sell-card p{margin:0;color:var(--muted);font-size:.94rem;flex:1}
+  .sell-card .use{font-size:.9rem;color:var(--ink)}
+  .sell-foot{display:flex;align-items:center;gap:10px;margin-top:6px}
+  .sell-price{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem}
+  @media(max-width:900px){.sell-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:680px){.sell-grid{grid-template-columns:1fr}}
   @media(max-width:900px){
     .grid{grid-template-columns:repeat(2,1fr)}
     .shops{grid-template-columns:repeat(2,1fr)}
@@ -259,6 +271,22 @@
   </div>
 </div>
 
+
+<section class="sell-top" id="what-we-sell">
+  <div class="wrap">
+    <div class="sec-head"><h2>What we sell — prices &amp; buying links</h2><p>Digital products you download in minutes: kids activity and colouring books, planners and productivity worksheets, personal development eBooks, and money-saving bundles. Start free, then pick what fits your life.</p></div>
+    <div class="sell-grid">
+      <article class="sell-card"><span class="tag">FREE · Start here</span><h3>Free Starter Pack</h3><p>A small free sample: preschool pages, captions and a habit tracker month.</p><p class="use"><strong>How to use:</strong> Use it first to see our style before you buy. Helps you start today at no cost.</p><div class="sell-foot"><span class="sell-price">$0</span><a class="buy" href="https://azharma2.gumroad.com/l/plrhkb" target="_blank" rel="noopener">Get free</a></div></article>
+      <article class="sell-card"><span class="tag">Kids · Ages 2–5</span><h3>Kids Activity & Colouring Books</h3><p>My First Preschool Activity Book — tracing, shapes, numbers, letters and colouring pages.</p><p class="use"><strong>How to use:</strong> Print a few pages a day for quiet practice. Helps little hands build writing and focus skills.</p><div class="sell-foot"><span class="sell-price">$4.99</span><a class="buy" href="https://azharma2.gumroad.com/l/riyxik" target="_blank" rel="noopener">Buy now</a></div></article>
+      <article class="sell-card"><span class="tag">Planner · Daily use</span><h3>Planners & Habit Trackers</h3><p>2027 Habit Tracker — a simple printable tracker for the full year.</p><p class="use"><strong>How to use:</strong> Tick one box each day you do your habit. Helps you see progress and stay consistent.</p><div class="sell-foot"><span class="sell-price">$4.99</span><a class="buy" href="https://azharma2.gumroad.com/l/ukdkek" target="_blank" rel="noopener">Buy now</a></div></article>
+      <article class="sell-card"><span class="tag">Productivity · Worksheets</span><h3>Productivity Toolkit</h3><p>15 worksheets to plan your day, build habits and stop putting work off.</p><p class="use"><strong>How to use:</strong> Fill one worksheet in the morning. Helps you choose a small next step and finish it.</p><div class="sell-foot"><span class="sell-price">$9.99</span><a class="buy" href="https://azharma2.gumroad.com/l/jhcwq" target="_blank" rel="noopener">Buy now</a></div></article>
+      <article class="sell-card"><span class="tag">Bundle · Habits</span><h3>Discipline Reset Bundle</h3><p>A discipline guide with bonus printables for a calmer daily routine.</p><p class="use"><strong>How to use:</strong> Read a short part, then use the printable for that day. Helps you build discipline step by step.</p><div class="sell-foot"><span class="sell-price">$12.99</span><a class="buy" href="https://azharma2.gumroad.com/l/discipline-reset-bundle" target="_blank" rel="noopener">Buy now</a></div></article>
+      <article class="sell-card"><span class="tag">Bundle · Best value</span><h3>Complete Life Upgrade Collection</h3><p>Four guides in one download, with a 90-day plan to follow.</p><p class="use"><strong>How to use:</strong> Follow the plan week by week. Helps you improve habits, focus and daily life in one place.</p><div class="sell-foot"><span class="sell-price">$24.99</span><a class="buy" href="https://azharma2.gumroad.com/l/wppfzj" target="_blank" rel="noopener">Buy now</a></div></article>
+      <article class="sell-card"><span class="tag">eBooks · $19.99 each</span><h3>Personal Development eBooks</h3><p>AI Can't Replace You, The Quiet Comeback and You Are Not Behind — honest guides for work and life.</p><p class="use"><strong>How to use:</strong> Read one chapter at a time and note one action. Helps you think clearly and move forward with confidence.</p><div class="sell-foot"><span class="sell-price">$19.99</span><a class="buy" href="https://azharma2.gumroad.com/l/ai-cant-replace-you" target="_blank" rel="noopener">Buy AI Can't Replace You</a></div></article>
+    </div>
+    <p class="fine" style="margin-top:16px">More $19.99 eBooks: <a href="https://azharma2.gumroad.com/l/the-quiet-comeback" target="_blank" rel="noopener">The Quiet Comeback — $19.99</a> · <a href="https://azharma2.gumroad.com/l/you-are-not-behind" target="_blank" rel="noopener">You Are Not Behind — $19.99</a>. All products are instant digital downloads. No shipping.</p>
+  </div>
+</section>
 <section id="new">
   <div class="wrap">
     <div class="sec-head"><h2>New this week</h2><p>Fresh tools for work and money.</p></div>
